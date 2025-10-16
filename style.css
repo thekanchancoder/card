@@ -1,0 +1,79 @@
+@font-face {
+  font-family: kugi;
+  src: url(./font/Kugile_Demo.ttf);
+}
+@font-face {
+  font-family: angelo;
+  src: url(./font/Angelos.ttf);
+}
+@font-face {
+  font-family: flag;
+  src: url(./font/Flagfies.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.main {
+  width: 300px;
+  height: 400px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.178);
+  background: skyblue;
+  margin: 40px 40px;
+  border-radius: 20px;
+  /* justify-content: space-around; */
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  flex-direction: column;
+  border: 2px solid black;
+  background-image: url(https://png.pngtree.com/background/20250108/original/pngtree-background-color-vector-for-id-card-picture-image_15289510.jpg);
+  background-size: cover;
+  background-position: center;
+  gap: 10px;}
+  
+img {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 50px;
+  margin: 20px;
+}
+h1 {
+  text-transform: capitalize;
+  font-size: 30px;
+  font-weight: 50;
+  font-family: angelo;
+  color: rgb(139, 6, 6);
+  /* padding-bottom: 80px; */
+}
+p {
+  text-transform: capitalize;
+  font-size: 15px;
+  font-weight: 15;
+  text-align: center;
+  color: black;
+ 
+}
+button {
+  height: 50px;
+  width: 90px;
+  border-radius: 30px;
+ text-transform: lowercase;
+  font-size: 20px;
+ border: transparent;
+ font-weight: 90px;
+ color: white;
+ background:skyblue;
+}
+button:hover{
+color: black;
+background-color: yellow;
+cursor: pointer;
+}
